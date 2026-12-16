@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="484" viewBox="0 0 860 484">
+<rect width="100%" height="100%" fill="#173d2c"/>
+<rect x="14" y="14" width="832" height="456" fill="#f7efda" stroke="#c9a227" stroke-width="2"/>
+<line x1="64" y1="14" x2="64" y2="470" stroke="#c0392b" stroke-width="1.5" opacity="0.55"/>
+<text x="84" y="48" font-family="Georgia,serif" font-size="22" fill="#2c2114">ARA 937 · Livro de Registro de Agentes</text>
+<text x="84" y="72" font-family="monospace" font-size="12" fill="#6b5836">data de referência 2026-12-16 · válido 3 · expirado 1 · revogado 1 · adulterado 1 · identidades fictícias</text>
+<text x="84" y="90" font-family="monospace" font-size="11" fill="#a31621">SIMULAÇÃO: assinatura de brinquedo — não prova identidade real</text>
+<line x1="30" y1="146" x2="830" y2="146" stroke="#d8c9a3" stroke-width="1"/>
+<text x="84" y="124" font-family="Georgia,serif" font-size="15" fill="#2c2114">AGT-001 · Aurora (fictícia) — pesquisadora</text>
+<text x="84" y="142" font-family="monospace" font-size="11.5" fill="#6b5836">validade 2027-06-30 · estado ativo · impressão b2c0451ce0f342c6…</text>
+<g transform="rotate(-5 730 124)"><rect x="644" y="106" width="172" height="36" fill="none" stroke="#1e6b3a" stroke-width="2.5" rx="4"/><text x="730" y="130" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#1e6b3a" text-anchor="middle">REGISTRADO</text></g>
+<line x1="30" y1="200" x2="830" y2="200" stroke="#d8c9a3" stroke-width="1"/>
+<text x="84" y="178" font-family="Georgia,serif" font-size="15" fill="#2c2114">AGT-002 · Bento (fictício) — arquivista</text>
+<text x="84" y="196" font-family="monospace" font-size="11.5" fill="#6b5836">validade 2027-01-15 · estado ativo · impressão 967acd289fe1216c…</text>
+<g transform="rotate(-5 730 178)"><rect x="644" y="160" width="172" height="36" fill="none" stroke="#1e6b3a" stroke-width="2.5" rx="4"/><text x="730" y="184" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#1e6b3a" text-anchor="middle">REGISTRADO</text></g>
+<line x1="30" y1="254" x2="830" y2="254" stroke="#d8c9a3" stroke-width="1"/>
+<text x="84" y="232" font-family="Georgia,serif" font-size="15" fill="#2c2114">AGT-003 · Cora (fictícia) — mensageira</text>
+<text x="84" y="250" font-family="monospace" font-size="11.5" fill="#6b5836">validade 2027-03-01 · estado revogado · impressão 09b7b92394e9f984…</text>
+<g transform="rotate(-5 730 232)"><rect x="644" y="214" width="172" height="36" fill="none" stroke="#a31621" stroke-width="2.5" rx="4"/><text x="730" y="238" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#a31621" text-anchor="middle">REVOGADO</text></g>
+<line x1="30" y1="308" x2="830" y2="308" stroke="#d8c9a3" stroke-width="1"/>
+<text x="84" y="286" font-family="Georgia,serif" font-size="15" fill="#2c2114">AGT-004 · Dario (fictício) — vigia</text>
+<text x="84" y="304" font-family="monospace" font-size="11.5" fill="#6b5836">validade 2026-01-31 · estado ativo · impressão 90ad800931f43850…</text>
+<g transform="rotate(-5 730 286)"><rect x="644" y="268" width="172" height="36" fill="none" stroke="#9a6a00" stroke-width="2.5" rx="4"/><text x="730" y="292" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#9a6a00" text-anchor="middle">EXPIRADO</text></g>
+<line x1="30" y1="362" x2="830" y2="362" stroke="#d8c9a3" stroke-width="1"/>
+<text x="84" y="340" font-family="Georgia,serif" font-size="15" fill="#2c2114">AGT-005 · Elisa (fictícia) — administradora</text>
+<text x="84" y="358" font-family="monospace" font-size="11.5" fill="#6b5836">validade 2027-09-09 · estado ativo · impressão 729264205b0a9702…</text>
+<g transform="rotate(-5 730 340)"><rect x="644" y="322" width="172" height="36" fill="none" stroke="#5b1a6e" stroke-width="2.5" rx="4"/><text x="730" y="346" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#5b1a6e" text-anchor="middle">ADULTERADO</text></g>
+<line x1="30" y1="416" x2="830" y2="416" stroke="#d8c9a3" stroke-width="1"/>
+<text x="84" y="394" font-family="Georgia,serif" font-size="15" fill="#2c2114">AGT-006 · Fábio (fictício) — tradutor</text>
+<text x="84" y="412" font-family="monospace" font-size="11.5" fill="#6b5836">validade 2027-12-01 · estado ativo · impressão f1eb043c5f316649…</text>
+<g transform="rotate(-5 730 394)"><rect x="644" y="376" width="172" height="36" fill="none" stroke="#1e6b3a" stroke-width="2.5" rx="4"/><text x="730" y="400" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#1e6b3a" text-anchor="middle">REGISTRADO</text></g>
+<circle cx="794" cy="422" r="30" fill="none" stroke="#c9a227" stroke-width="2.5"/>
+<circle cx="794" cy="422" r="23" fill="none" stroke="#c9a227" stroke-width="1"/>
+<text x="794" y="426" font-family="Georgia,serif" font-size="11" fill="#8a6d1c" text-anchor="middle">ARA 937</text>
+<text x="84" y="454" font-family="monospace" font-size="11" fill="#6b5836">revogações: AGT-003 · impressão = SHA-256 canônico · assinatura simulada (HMAC, chave pública)</text>
+</svg>

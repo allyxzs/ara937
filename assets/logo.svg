@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="10" fill="#173d2c"/>
+  <rect x="10" y="10" width="172" height="172" rx="6" fill="none" stroke="#c9a227" stroke-width="2"/>
+  <!-- livro de registro aberto -->
+  <path d="M96 52 C78 40 52 38 34 44 L34 138 C52 132 78 134 96 146 C114 134 140 132 158 138 L158 44 C140 38 114 40 96 52 Z" fill="#f7efda" stroke="#cbb98d" stroke-width="2"/>
+  <line x1="96" y1="52" x2="96" y2="146" stroke="#d8c9a3" stroke-width="3"/>
+  <g stroke="#cbb98d" stroke-width="3">
+    <line x1="46" y1="64" x2="84" y2="60"/><line x1="46" y1="80" x2="84" y2="76"/>
+    <line x1="46" y1="96" x2="76" y2="93"/><line x1="108" y1="60" x2="146" y2="64"/>
+    <line x1="108" y1="76" x2="146" y2="80"/>
+  </g>
+  <line x1="52" y1="48" x2="52" y2="132" stroke="#c0392b" stroke-width="1.5" opacity="0.55"/>
+  <!-- carimbo REGISTRADO -->
+  <g transform="rotate(-7 124 112)">
+    <rect x="102" y="100" width="72" height="24" rx="3" fill="none" stroke="#1e6b3a" stroke-width="2.5"/>
+    <text x="138" y="117" font-family="monospace" font-size="10.5" font-weight="bold" letter-spacing="1" fill="#1e6b3a" text-anchor="middle">REGISTRADO</text>
+  </g>
+  <!-- selo dourado -->
+  <circle cx="58" cy="122" r="17" fill="none" stroke="#c9a227" stroke-width="2.5"/>
+  <circle cx="58" cy="122" r="12" fill="none" stroke="#c9a227" stroke-width="1"/>
+  <text x="58" y="126" font-family="Georgia,serif" font-size="9" fill="#8a6d1c" text-anchor="middle">937</text>
+  <text x="96" y="170" font-family="Georgia,serif" font-size="15" letter-spacing="3" fill="#e8d9a8" text-anchor="middle">ARA 937</text>
+</svg>
