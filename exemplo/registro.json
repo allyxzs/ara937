@@ -1,0 +1,112 @@
+{
+  "dataReferencia": "2026-12-16",
+  "identidades": [
+    {
+      "id": "AGT-001",
+      "nome": "Aurora (fictícia)",
+      "papel": "pesquisadora",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-06-30",
+      "estado": "ativo"
+    },
+    {
+      "id": "AGT-002",
+      "nome": "Bento (fictício)",
+      "papel": "arquivista",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-01-15",
+      "estado": "ativo"
+    },
+    {
+      "id": "AGT-003",
+      "nome": "Cora (fictícia)",
+      "papel": "mensageira",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-03-01",
+      "estado": "revogado"
+    },
+    {
+      "id": "AGT-004",
+      "nome": "Dario (fictício)",
+      "papel": "vigia",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2026-01-31",
+      "estado": "ativo"
+    },
+    {
+      "id": "AGT-005",
+      "nome": "Elisa (fictícia)",
+      "papel": "cartógrafa",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-09-09",
+      "estado": "ativo"
+    },
+    {
+      "id": "AGT-006",
+      "nome": "Fábio (fictício)",
+      "papel": "tradutor",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-12-01",
+      "estado": "ativo"
+    }
+  ],
+  "revogacoes": [
+    "AGT-003"
+  ],
+  "credenciaisApresentadas": [
+    {
+      "id": "AGT-001",
+      "nome": "Aurora (fictícia)",
+      "papel": "pesquisadora",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-06-30",
+      "impressaoDigital": "b2c0451ce0f342c655ec47545a87eba201ba62607aeb08647901e88ccdb959fb",
+      "assinatura": "727f0bb2ad81a6dbcf3cc53029f5a9f9789fc7ccd63839e2405ea10085e3e4ba"
+    },
+    {
+      "id": "AGT-002",
+      "nome": "Bento (fictício)",
+      "papel": "arquivista",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-01-15",
+      "impressaoDigital": "967acd289fe1216c5294db3c73a62025868ef0c2c3fd270f4327cf605b77ebed",
+      "assinatura": "610557046624eaeda2ca25d3068b208d1054be9fa2aa0227e3b7d3098985263d"
+    },
+    {
+      "id": "AGT-003",
+      "nome": "Cora (fictícia)",
+      "papel": "mensageira",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-03-01",
+      "impressaoDigital": "09b7b92394e9f9848736c6f0e12aacfbb86ce7d52e22e4738533e21947e355ad",
+      "assinatura": "622c866dc3fb3ebc1de6ad4a57bf04933041db944f249169064d805166dbdeab"
+    },
+    {
+      "id": "AGT-004",
+      "nome": "Dario (fictício)",
+      "papel": "vigia",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2026-01-31",
+      "impressaoDigital": "90ad800931f438503c03a998833e7b064b4acca41b9e0dbf53369e3f5714058a",
+      "assinatura": "274f1ab487c86edb22f0925a33f6dcc1ffa3421204663cc44eb8022bdf8a2865"
+    },
+    {
+      "id": "AGT-005",
+      "nome": "Elisa (fictícia)",
+      "papel": "administradora",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-09-09",
+      "impressaoDigital": "729264205b0a9702157fb4ba250f4093a9bf40bd3dbeecb6edbfde1e7ec0a175",
+      "assinatura": "d36b803b44ea4baa4bbce7f101c0285a6d3e443fa8b62077bc7f1c386afc514c"
+    },
+    {
+      "id": "AGT-006",
+      "nome": "Fábio (fictício)",
+      "papel": "tradutor",
+      "emissor": "Cartório ARA (fictício)",
+      "validade": "2027-12-01",
+      "impressaoDigital": "f1eb043c5f316649b705f1e46c271d4e57caac5e01103ef85d013596f2eb16f2",
+      "assinatura": "bab70d2a7fa43347986ed9901f71941088e3591b3bf5a69642e65ef8ecfb36c0"
+    }
+  ]
+}
